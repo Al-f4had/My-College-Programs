@@ -1,0 +1,10 @@
+ol {
+    background-color: lightgray;
+    color: blue;
+    padding: 20px;
+}
+
+li {
+    margin: 10px;
+    font-family: Arial;
+}
